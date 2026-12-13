@@ -16259,6 +16259,216 @@
           "stars": 233
         }
       }
+    },
+    {
+      "date": "2026-12-13",
+      "repos": {
+        "openclaw/AXorcist": {
+          "forks": 33,
+          "pushed_at": "2026-12-12T23:29:52Z",
+          "stars": 335
+        },
+        "openclaw/Peekaboo": {
+          "forks": 428,
+          "pushed_at": "2026-12-13T06:06:35Z",
+          "stars": 5608
+        },
+        "openclaw/Tachikoma": {
+          "forks": 54,
+          "pushed_at": "2026-12-12T22:32:24Z",
+          "stars": 302
+        },
+        "openclaw/acpx": {
+          "forks": 385,
+          "pushed_at": "2026-12-13T04:30:41Z",
+          "stars": 3529
+        },
+        "openclaw/agent-skills": {
+          "forks": 131,
+          "pushed_at": "2026-12-12T21:16:07Z",
+          "stars": 1131
+        },
+        "openclaw/clawhub": {
+          "forks": 1495,
+          "pushed_at": "2026-12-12T11:28:36Z",
+          "stars": 9583
+        },
+        "openclaw/clawpatch": {
+          "forks": 118,
+          "pushed_at": "2026-12-12T02:10:38Z",
+          "stars": 824
+        },
+        "openclaw/clawsweeper": {
+          "forks": 322,
+          "pushed_at": "2026-12-13T01:58:07Z",
+          "stars": 2008
+        },
+        "openclaw/clickclack": {
+          "forks": 81,
+          "pushed_at": "2026-12-12T02:05:38Z",
+          "stars": 328
+        },
+        "openclaw/crabbox": {
+          "forks": 221,
+          "pushed_at": "2026-12-13T05:16:18Z",
+          "stars": 1567
+        },
+        "openclaw/crabfleet": {
+          "forks": 39,
+          "pushed_at": "2026-12-07T23:16:15Z",
+          "stars": 247
+        },
+        "openclaw/discrawl": {
+          "forks": 105,
+          "pushed_at": "2026-12-12T12:51:53Z",
+          "stars": 870
+        },
+        "openclaw/gogcli": {
+          "forks": 748,
+          "pushed_at": "2026-12-12T02:29:46Z",
+          "stars": 8655
+        },
+        "openclaw/goplaces": {
+          "forks": 38,
+          "pushed_at": "2026-12-07T23:08:42Z",
+          "stars": 268
+        },
+        "openclaw/imsg": {
+          "forks": 215,
+          "pushed_at": "2026-12-12T08:12:23Z",
+          "stars": 1433
+        },
+        "openclaw/lobster": {
+          "forks": 291,
+          "pushed_at": "2026-12-12T02:15:53Z",
+          "stars": 1283
+        },
+        "openclaw/mcporter": {
+          "forks": 370,
+          "pushed_at": "2026-12-12T10:31:52Z",
+          "stars": 5161
+        },
+        "openclaw/nix-openclaw": {
+          "forks": 229,
+          "pushed_at": "2026-12-12T02:54:22Z",
+          "stars": 718
+        },
+        "openclaw/openclaw": {
+          "forks": 84082,
+          "pushed_at": "2026-12-13T06:10:04Z",
+          "stars": 396082
+        },
+        "openclaw/openclaw-ansible": {
+          "forks": 251,
+          "pushed_at": "2026-12-09T18:21:05Z",
+          "stars": 604
+        },
+        "openclaw/openclaw-enterprise": {
+          "forks": 146,
+          "pushed_at": "2026-12-13T05:57:06Z",
+          "stars": 509
+        },
+        "openclaw/openclaw-windows-node": {
+          "forks": 373,
+          "pushed_at": "2026-12-13T03:28:02Z",
+          "stars": 2237
+        },
+        "openclaw/remindctl": {
+          "forks": 87,
+          "pushed_at": "2026-12-09T18:56:21Z",
+          "stars": 437
+        },
+        "openclaw/slacrawl": {
+          "forks": 31,
+          "pushed_at": "2026-12-12T03:37:25Z",
+          "stars": 246
+        },
+        "openclaw/spogo": {
+          "forks": 44,
+          "pushed_at": "2026-12-12T01:56:27Z",
+          "stars": 283
+        },
+        "openclaw/wacli": {
+          "forks": 409,
+          "pushed_at": "2026-12-12T01:12:20Z",
+          "stars": 2986
+        },
+        "openclaw/wacrawl": {
+          "forks": 41,
+          "pushed_at": "2026-12-12T10:11:49Z",
+          "stars": 321
+        },
+        "steipete/CodexBar": {
+          "forks": 2323,
+          "pushed_at": "2026-12-13T06:05:59Z",
+          "stars": 23718
+        },
+        "steipete/Demark": {
+          "forks": 25,
+          "pushed_at": "2026-11-16T07:10:34Z",
+          "stars": 263
+        },
+        "steipete/RepoBar": {
+          "forks": 140,
+          "pushed_at": "2026-12-12T04:48:32Z",
+          "stars": 2239
+        },
+        "steipete/Trimmy": {
+          "forks": 41,
+          "pushed_at": "2026-12-12T05:33:43Z",
+          "stars": 754
+        },
+        "steipete/agent-scripts": {
+          "forks": 682,
+          "pushed_at": "2026-12-12T20:07:07Z",
+          "stars": 7603
+        },
+        "steipete/birdclaw": {
+          "forks": 160,
+          "pushed_at": "2026-12-05T22:08:43Z",
+          "stars": 1688
+        },
+        "steipete/oracle": {
+          "forks": 434,
+          "pushed_at": "2026-12-12T23:26:42Z",
+          "stars": 4085
+        },
+        "steipete/poltergeist": {
+          "forks": 40,
+          "pushed_at": "2026-12-12T03:09:37Z",
+          "stars": 451
+        },
+        "steipete/sag": {
+          "forks": 63,
+          "pushed_at": "2026-12-12T02:29:13Z",
+          "stars": 590
+        },
+        "steipete/speaking": {
+          "forks": 12,
+          "pushed_at": "2026-10-02T17:59:23Z",
+          "stars": 240
+        },
+        "steipete/steipete.me": {
+          "forks": 180,
+          "pushed_at": "2026-12-12T00:58:51Z",
+          "stars": 450
+        },
+        "steipete/summarize": {
+          "forks": 477,
+          "pushed_at": "2026-12-12T23:11:44Z",
+          "stars": 6907
+        },
+        "steipete/sweet-cookie": {
+          "forks": 48,
+          "pushed_at": "2026-12-12T04:08:55Z",
+          "stars": 226
+        },
+        "steipete/tmuxwatch": {
+          "forks": 16,
+          "pushed_at": "2026-12-12T03:18:28Z",
+          "stars": 233
+        }
+      }
     }
   ]
 }
