@@ -70,6 +70,8 @@ AUTO_KEYWORD_TERMS: tuple[tuple[str, tuple[str, ...]], ...] = (
     ("Review", ("review", "pull request", "triage")),
     ("Crawler", ("crawler", "crawl")),
     ("Agents", ("agent", "agents", "agentic")),
+    ("Remote Desktop", ("remote desktop",)),
+    ("VNC", ("vnc",)),
 )
 SUBSTRING_KEYWORDS = {"OpenClaw", "MCP", "ACP", "CLI", "Nix", "AI"}
 
@@ -461,11 +463,21 @@ def normalize_repo(item: dict[str, Any]) -> dict[str, Any]:
     license_spdx = license_info.get("spdx_id") if isinstance(license_info, dict) else None
     if not license_spdx or license_spdx == "NOASSERTION":
         license_spdx = "n/a"
+    description = item.get("description") or ""
+    # Checked 2026-12-31: openclaw/crabfleet's GitHub description still says
+    # "Mission control for agent runs.", while its README describes a VNC remote
+    # desktop app. Use the README lead sentence only while that stale description
+    # remains, so any later upstream description change takes precedence.
+    if (
+        str(item.get("full_name", "")).lower() == "openclaw/crabfleet"
+        and description == "Mission control for agent runs."
+    ):
+        description = "Crabfleet is a remote desktop app for VNC."
     return {
         "name": item.get("name", ""),
         "full_name": item.get("full_name", ""),
         "url": item.get("html_url", ""),
-        "description": item.get("description") or "",
+        "description": description,
         "language": item.get("language") or "Mixed",
         "topics": item.get("topics") or [],
         "stars": int(item.get("stargazers_count") or 0),
